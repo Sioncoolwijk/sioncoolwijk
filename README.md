@@ -1,5 +1,5 @@
 # Sion Coolwijk
-Entrepeneur and tech enthusiast focused on building scalable data infrastructures and production ready web applications. I combine a strong academic background with hands on experience across startups scale ups and enterprise environments.
+Entrepreneur and tech enthusiast focused on building scalable data infrastructures and production ready web applications. I combine a strong academic background with hands on experience across startups scale ups and enterprise environments.
 Currently focused on growing **Datagrove** and delivering high quality engineering work for clients.
 
 ## 🚀 About me
