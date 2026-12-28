@@ -1,4 +1,7 @@
 # Sion Coolwijk
+
+[![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=Sioncoolwijk&theme=0)](https://git-wrapped.com/profiles/Sioncoolwijk)
+
 Entrepreneur and tech enthusiast focused on building scalable data infrastructures and production ready web applications. I combine a strong academic background with hands on experience across startups scale ups and enterprise environments.
 Currently focused on growing **Datagrove** and delivering high quality engineering work for clients.
 
@@ -49,9 +52,6 @@ Website: https://datagrove.nl
 - Building modern web applications  
 - Shipping mobile apps for iOS and Android  
 - Developing internal tools and platforms  
-
-## 📊 GitHub Wrapped 2026
-[![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=Sioncoolwijk&theme=0)](https://git-wrapped.com/profiles/Sioncoolwijk)
 
 ## 📫 Contact
 Email: info@datagrove.nl
